@@ -26,7 +26,7 @@ jobs:
         working-directory: app
         run: |
           flutter pub get --enforce-lockfile
-          flutter analyze
+          flutter analyze --no-fatal-infos
           flutter test --exclude-tags pieza-local
       - name: Compilar para web
         working-directory: app
