@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano MIDI Practice</title>
+<meta name="description" content="Práctica guiada de piano con un instrumento MIDI, en el navegador.">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0 auto; max-width: 52rem; padding: 3rem 1.25rem; background: #10131c; color: #e4e7f0; font: 1.05rem/1.6 system-ui, sans-serif; }
+  h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 .5rem; }
+  h2 { font-size: 1.3rem; margin: 2.5rem 0 .5rem; }
+  a { color: #9db8ff; }
+  .abrir { display: inline-block; margin: 1rem 0; padding: .7rem 1.4rem; border-radius: .5rem; background: #3b5ba5; color: #fff; text-decoration: none; font-weight: 600; }
+  .abrir:hover, .abrir:focus-visible { background: #4a6dbf; }
+  .hoja { background: #fff; border-radius: .5rem; padding: .75rem; }
+  .hoja img { display: block; width: 100%; height: auto; }
+  footer { margin-top: 3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Piano MIDI Practice</h1>
+  <p>Las notas de una canción caen hacia el teclado y la aplicación escucha tu piano por MIDI para marcar cada una como acertada o fallada.</p>
+  <a class="abrir" href="app/">Abrir la aplicación</a>
+
+  <h2>Con un piano</h2>
+  <p>Usa Chrome o Edge en un computador. Conecta el piano por USB, abre la aplicación y acepta el permiso de MIDI. En la pestaña Entrada MIDI aparecen el instrumento y las teclas que pulsas.</p>
+
+  <h2>Sin un piano</h2>
+  <p>Pulsa el botón de tocar con la opción Demostración encendida y la aplicación toca la pieza sola. En la pestaña Biblioteca se cambia de canción.</p>
+
+  <h2>Partitura: Himno a la alegría</h2>
+  <p>Arreglo sencillo a dos manos de la melodía de Beethoven, el mismo que trae la aplicación.</p>
+  <a class="hoja" style="display:block" href="partituras/himno-a-la-alegria.svg"><img src="partituras/himno-a-la-alegria.svg" alt="Partitura del Himno a la alegría en do mayor, 16 compases a dos manos"></a>
+  <p><a href="partituras/himno-a-la-alegria.musicxml" download>Descargar en MusicXML</a>, para abrirla en MuseScore u otro editor.</p>
+</main>
+<footer><a href="https://github.com/cardel/piano-midi-practice">Código en GitHub</a></footer>
+</body>
+</html>
