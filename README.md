@@ -67,3 +67,7 @@ derechos de autor que no se incluye en el repositorio.
 | `app/lib/ui` | teclado y cascada de notas |
 | `sitio` | página del proyecto |
 | `tools` | inspección de archivos MIDI y generación de la pieza |
+
+## Licencia
+
+[MIT](LICENSE).

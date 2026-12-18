@@ -1,2 +1,4 @@
 /sitio/app/
 __pycache__/
+# Arreglo con derechos de autor que usan las pruebas pieza-local
+/app/assets/canciones/saint-seiya-ost-elysium.mid
